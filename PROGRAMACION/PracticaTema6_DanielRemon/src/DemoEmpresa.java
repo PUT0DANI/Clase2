@@ -6,7 +6,10 @@ public class DemoEmpresa {
         //  Crear empleados
         Empleado e1 = new Empleado("Manolo", "Diaz", LocalDate.of(2006,5,5), "18677612D", 1300.50, "Limpiador");
         Empleado e2 = new Empleado("Mariano", "Perez", LocalDate.of(2010,8,23), "18674124D", 1920.30, "GerenteA");
-        Empleado e3 = new Empleado("Pacoo", "Sanchez", LocalDate.of(2015,1,8), "18889892S", 2600.10, "Director");
+        Empleado e3 = new Empleado("Pacoo", "Sanchez", LocalDate.of(2005,3,8), "1888989S", 2600.10, "Director");
+        Empleado e4 = new Empleado("Angel", "Gutierrez", LocalDate.of(2019,11,18), "18232456L", 1600.10, "Gestor");
+        Empleado e5 = new Empleado("Dani", "Remon", LocalDate.of(2023,12,18), "12345678P", 1300.10, "Seguridad");
+
 
         // Crear empresa
         Empresa empresa1 = new Empresa();
@@ -15,6 +18,11 @@ public class DemoEmpresa {
         empresa1.getEmpleados().add(e1);
         empresa1.getEmpleados().add(e2);
         empresa1.getEmpleados().add(e3);
+        empresa1.getEmpleados().add(e4);
+        empresa1.getEmpleados().add(e5);
+
+
+
 
         //  Mostrar Empleados
         empresa1.mostrarEmpleados();
