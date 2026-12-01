@@ -14,7 +14,7 @@ public class DemoVideoteca {
         Videoteca v1 = new Videoteca();
 
         v1.getVideoteca().add(p1);
-        v1.getVideoteca().add(p5);
+        v1.getVideoteca().add(p2);
         v1.getVideoteca().add(p3);
         v1.getVideoteca().add(p4);
         v1.getVideoteca().add(p5);
