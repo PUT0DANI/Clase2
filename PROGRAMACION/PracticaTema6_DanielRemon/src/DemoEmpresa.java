@@ -11,6 +11,7 @@ public class DemoEmpresa {
         Empleado e5 = new Empleado("Dani", "Remon", LocalDate.of(2023,12,18), "12345678P", 1300.10, "Seguridad");
 
 
+
         // Crear empresa
         Empresa empresa1 = new Empresa();
 
